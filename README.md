@@ -119,3 +119,9 @@ arquitectura, calidad y seguridad tomadas por mí en cada paso:
    los fallos de la IA que se pararon al revisar y cómo se corrigieron.
 4. [`ai-workspace/proceso.md`](ai-workspace/proceso.md): el diario completo, bloque a bloque.
 5. [`ai-workspace/metodologia.md`](ai-workspace/metodologia.md): por qué trabajé así.
+
+## Autor
+
+**Pablo M. Del Castillo López**, Full Stack Developer (Automatización e IA) en Indra Group.
+
+[Portfolio](https://portfolio.pablosrv.com) · [LinkedIn](https://www.linkedin.com/in/pablo-del-castillo-lopez) · [GitHub](https://github.com/Pablocstlpz)
